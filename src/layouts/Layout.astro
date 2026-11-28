@@ -1,5 +1,6 @@
 ---
 import "../global.css";
+import MusicPlayer from "../components/MusicPlayer.astro";
 
 interface Props {
   title?: string;
@@ -19,6 +20,7 @@ const { title = "Alejo Tello | Portafolio" } = Astro.props;
   </head>
   <body>
     <slot />
+    <MusicPlayer />
   </body>
 </html>
 

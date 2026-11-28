@@ -30,28 +30,59 @@
       }
     ]
   },
-
   "work": [
     {
-      "name": "Ingeniería Aplicada ITD SAS",
-      "position": "Desarrollador y analista de datos — Ingeniería General & IoT",
+      "name": "ENGLISH FROM ZERO, GESTOR CAMPAÑAS EMAIL (Profesional independiente)",
+      "position": "Desarrollador de aplicaciones",
       "url": "",
-      "startDate": "2026-01-31",
-      "endDate": "2026-05-29",
-      "summary": "Experiencia laboral de 6 meses aplicando conocimientos de ingeniería informática en entornos reales, trabajando con modelos de Machine Learning, TinyML, gestión de datos y apoyo en procesos técnicos e industriales.",
+      "startDate": "2026-09-01",
+      "endDate": null,
+      "dateLabel": "sept. 2026 - actualidad",
+      "location": "San Juan de Pasto, Nariño, Colombia",
+      "summary": "Diseño y desarrollo aplicaciones completas, desde la arquitectura hasta el despliegue, combinando desarrollo full-stack con automatización e IA. Dos proyectos representativos:",
       "highlights": [
-        "Desarrollo de modelos de Machine Learning y adaptación a TinyML para sistemas embebidos e IoT",
+        "GESTOR-CAMPANAS-EMAIL — Aplicación de automatización para la gestión de campañas de correo masivo: limpieza y depuración de la base de compradores, selección de correos con filtros, verificación de validez con ClearBounce (con caché para no gastar créditos), control de estados (disponible, usado, inválido, baja) y exportación de lotes listos para Brevo. Servidor local en Flask con SQLite, respaldos automáticos y sincronización de estado entre los dos usuarios para evitar duplicados. Automatiza un flujo que antes era manual y reduce el trabajo operativo del equipo.",
+        "ENGLISH-FROM-ZERO — Aplicación para aprender inglés desde cero para hispanohablantes: 100 % offline, sin cuentas ni APIs de pago, con ruta A0–C1, repetición espaciada (FSRS), gramática inductiva, diccionario integrado y exportación de progreso por archivo o código QR. Desarrollada en React 19 + TypeScript + Vite para PC y empaquetada con Capacitor para Android, con IndexedDB (Dexie) para el progreso, pruebas automatizadas del motor de repaso y compilación del APK vía GitHub Actions.",
+        "En ambos proyectos trabajé el ciclo completo: definición de requisitos, diseño de la arquitectura, desarrollo frontend y backend, modelado de datos, pruebas y despliegue, apoyándome en herramientas de IA para acelerar el desarrollo."
+      ]
+    },
+    {
+      "name": "GONZALEZ Y ASOCIADOS SAS",
+      "position": "Desarrollador",
+      "url": "",
+      "startDate": "2026-09-01",
+      "endDate": "2026-11-30",
+      "dateLabel": "sept. 2026 - nov. 2026",
+      "location": "Remoto",
+      "summary": "Trabajé en conjunto con otro desarrollador en el sitio web de la feria de moda Nariñotext (WordPress + Elementor Pro, tema hijo con sistema de diseño propio, mobile-first y animaciones GSAP). Mi aporte principal se centró en la automatización operativa y la gestión de datos:",
+      "highlights": [
+        "Desarrollé la aplicación de automatización interna que optimiza la selección y depuración de la base de compradores: limpieza de contactos, filtros, verificación con ClearBounce, control de estados y exportación de lotes listos para Brevo, evitando duplicados entre dos personas.",
+        "Coordiné e implementé en gran medida la infraestructura de correo masivo con Brevo para una base de ~36.000 contactos: verificación de autenticación del dominio (SPF, DKIM, DMARC), subdominio de marca, remitente verificado y calentamiento progresivo por lotes, manteniendo una tasa de rebote duro inferior al 1 %.",
+        "Gestioné la base de datos de contactos, aplicando validación y normalización de datos (teléfono, NIT, ciudad) antes de almacenarlos.",
+        "Implementé formularios personalizados para el personal de Nariñotext, con generación de escarapelas y almacenamiento de la información en una base de datos independiente, asegurando que cada registro quedara correcto y disponible para el evento.",
+        "Realicé pruebas funcionales de la pasarela de pagos (WooCommerce + Wompi) en sandbox: pagos aprobados, rechazados y abandonados, verificando que todo el flujo corriera bien (la integración como tal la hizo mi compañero).",
+        "En conjunto con mi compañero se cubrieron también el registro de visitantes con QR y verificación por roles, la integración con Google Sheets y n8n, el despliegue en Hostinger con CI desde GitHub, SSL, caché y respaldos, así como el cumplimiento de la Ley 1581 de 2012. Mi mayor aporte estuvo en la automatización del trabajo operativo, Brevo, la gestión de la base de datos y los formularios de personal, además de las pruebas de funcionamiento del sistema."
+      ]
+    },
+    {
+      "name": "Ingeniería Aplicada ITD SAS",
+      "position": "Desarrollador y analista de datos",
+      "url": "",
+      "startDate": "2026-01-01",
+      "endDate": "2026-05-31",
+      "dateLabel": "ene. 2026 - may. 2026",
+      "location": "Remoto",
+      "summary": "Desarrollo de modelos de Machine Learning y adaptación a TinyML para sistemas embebidos e IoT",
+      "highlights": [
         "Organización, limpieza y estructuración de bases de datos para integración y entrenamiento de modelos",
         "Análisis y procesamiento de datos para generación de reportes e información técnica",
         "Elaboración y corrección de documentación técnica y académica bajo normas APA y lineamientos institucionales",
         "Gestión y organización de figuras, tablas, referencias y formato en documentos técnicos",
         "Apoyo en actividades de mecánica general e industrial",
-        "Apoyo en procesos de soldadura y actividades operativas del área técnica",
-        "Horario: Lunes a Viernes 8:00 a.m. – 5:00 p.m."
+        "Apoyo en procesos de soldadura y actividades operativas del área técnica"
       ]
     }
   ],
-
   "education": [
     {
       "institution": "Corporación Universitaria Autónoma de Nariño",
@@ -62,126 +93,283 @@
       "summary": "Ingeniería Informática en proceso de grado. Formación orientada al <span class='text-cyan-400 font-semibold'>desarrollo de software</span>, <span class='text-blue-400 font-semibold'>bases de datos</span>, <span class='text-pink-400 font-semibold'>análisis de datos</span> y tecnologías como <span class='text-sky-400 font-semibold'>Machine Learning</span> y <span class='text-purple-400 font-semibold'>TinyML</span>."
     }
   ],
-
   "skills": [
-    { "name": "HTML", "level": "Intermedio" },
-    { "name": "CSS", "level": "Intermedio" },
-    { "name": "JavaScript", "level": "Intermedio" },
-    { "name": "React", "level": "Intermedio" },
-    { "name": "TypeScript", "level": "Básico" },
-
-    { "name": "Python", "level": "Intermedio" },
-    { "name": "Java", "level": "Intermedio" },
-    { "name": "C++", "level": "Intermedio" },
-    { "name": "Django", "level": "Básico" },
-
-    { "name": "MySQL", "level": "Intermedio" },
-    { "name": "Bases de Datos", "level": "Intermedio" },
-    { "name": "Análisis de Datos", "level": "Intermedio" },
-
-    { "name": "Machine Learning", "level": "Básico" },
-    { "name": "IoT / TinyML", "level": "Intermedio" },
-    { "name": "Edge Impulse", "level": "Básico" },
-
-    { "name": "Git & GitHub", "level": "Intermedio" },
-    { "name": "Google Colab", "level": "Intermedio" },
-
-    { "name": "Redes", "level": "Básico" },
-    { "name": "Seguridad Informática", "level": "Básico" }
-  ],
-
-  "languages": [
-    { "language": "Español", "fluency": "Nativo" },
-    { "language": "Inglés", "fluency": "Nivel 6 (Universidad)" }
-  ],
-
-  "projects": [
     {
-      "name": "CodeQuest - POO Gamificado",
-      "isActive": true,
-      "description": "Plataforma web educativa gamificada para la enseñanza de Programación Orientada a Objetos en Python, con evaluación automática mediante IA, sistema de XP, ranking y monitoreo académico.",
-      "highlights": [
-        "Desarrollado con Django, Python, MySQL y Tailwind CSS",
-        "Integración de IA (LLaMA 3.1 vía Groq API) para evaluación automática y retroalimentación",
-        "Sistema de gamificación con XP, niveles, logros y ranking global",
-        "Ejecución segura de código Python en tiempo real",
-        "Dashboard para estudiantes y docentes con estadísticas y seguimiento académico",
-        "Proyecto de tesis universitaria"
-      ],
-      "url": "https://github.com/THEBAT02468/codequest"
+      "name": "HTML",
+      "level": "Intermedio"
     },
     {
-      "name": "CinePlus",
-      "isActive": true,
-      "description": "Sistema de gestión de salas de cine con programa de fidelización y control de usuarios.",
-      "highlights": [
-        "MySQL + Python (Django)",
-        "Gestión de películas, horarios y boletos",
-        "Proyecto de Bases de Datos II"
-      ]
+      "name": "CSS",
+      "level": "Intermedio"
     },
     {
-      "name": "PetShop Online",
-      "isActive": true,
-      "description": "Tienda en línea de productos para mascotas con animaciones, rutas y carrito de compras.",
-      "highlights": [
-        "Vite + React + TypeScript",
-        "Animaciones con JavaScript externo",
-        "Diseño responsivo moderno"
-      ],
-      "url": "https://github.com/AlejoTello/PetShop-Online"
+      "name": "JavaScript",
+      "level": "Intermedio"
     },
     {
-      "name": "Club de Barcos",
-      "isActive": true,
-      "description": "Base de datos relacional normalizada para gestionar socios, barcos, puertos y salidas.",
-      "highlights": [
-        "Modelo E-R normalizado",
-        "Relaciones muchos a muchos",
-        "Práctica avanzada de bases de datos"
-      ]
+      "name": "React",
+      "level": "Intermedio"
     },
     {
-      "name": "Veterinaria Web",
-      "isActive": true,
-      "description": "Sitio web completo para veterinaria con secciones animadas y diseño con Tailwind + JS.",
-      "highlights": [
-        "Secciones dinámicas",
-        "Animaciones con JavaScript",
-        "Desarrollo front-end completo"
-      ]
+      "name": "TypeScript",
+      "level": "Básico"
     },
     {
-      "name": "Librería Digital",
-      "isActive": true,
-      "description": "Sistema de gestión para una librería, con control de libros, clientes y ventas.",
-      "highlights": [
-        "Modelo entidad-relación y consultas SQL",
-        "Gestión completa de inventario y ventas",
-        "Proyecto académico en bases de datos"
-      ]
+      "name": "Python",
+      "level": "Intermedio"
     },
     {
-      "name": "Juego del Ahorcado (Java)",
-      "isActive": true,
-      "description": "Juego clásico de consola en Java, con sistema de intentos y detección de letras.",
-      "highlights": [
-        "Desarrollo orientado a objetos",
-        "Validación dinámica de entrada",
-        "Diseño simple y funcional"
-      ]
+      "name": "Java",
+      "level": "Intermedio"
     },
     {
-      "name": "Tienda Electrónica (C++)",
-      "isActive": true,
-      "description": "Aplicación de consola que realiza facturación con IVA y descuentos automáticos.",
-      "highlights": [
-        "Pseudocódigo, diagrama de flujo y código funcional",
-        "Ejercicio de lógica y estructuras de control"
-      ]
+      "name": "C++",
+      "level": "Intermedio"
+    },
+    {
+      "name": "Django",
+      "level": "Básico"
+    },
+    {
+      "name": "MySQL",
+      "level": "Intermedio"
+    },
+    {
+      "name": "Bases de Datos",
+      "level": "Intermedio"
+    },
+    {
+      "name": "Análisis de Datos",
+      "level": "Intermedio"
+    },
+    {
+      "name": "Machine Learning",
+      "level": "Básico"
+    },
+    {
+      "name": "IoT / TinyML",
+      "level": "Intermedio"
+    },
+    {
+      "name": "Edge Impulse",
+      "level": "Básico"
+    },
+    {
+      "name": "Git & GitHub",
+      "level": "Intermedio"
+    },
+    {
+      "name": "Google Colab",
+      "level": "Intermedio"
+    },
+    {
+      "name": "Redes",
+      "level": "Básico"
+    },
+    {
+      "name": "Seguridad Informática",
+      "level": "Básico"
+    },
+    {
+      "name": "Flask",
+      "level": "Intermedio"
+    },
+    {
+      "name": "SQLite",
+      "level": "Intermedio"
+    },
+    {
+      "name": "React 19",
+      "level": "Intermedio"
+    },
+    {
+      "name": "Capacitor",
+      "level": "Intermedio"
+    },
+    {
+      "name": "WordPress",
+      "level": "Intermedio"
+    },
+    {
+      "name": "Elementor Pro",
+      "level": "Intermedio"
+    },
+    {
+      "name": "GSAP",
+      "level": "Intermedio"
+    },
+    {
+      "name": "Brevo",
+      "level": "Avanzado"
+    },
+    {
+      "name": "TinyML",
+      "level": "Intermedio"
     }
   ],
-
+  "languages": [
+    {
+      "language": "Español",
+      "fluency": "Nativo"
+    },
+    {
+      "language": "Inglés",
+      "fluency": "Nivel 6 (Universidad)"
+    }
+  ],
+  "projects": [
+    {
+      "name": "CodeQuest — Plataforma Gamificada de Aprendizaje de POO",
+      "isActive": true,
+      "description": "Plataforma web educativa que enseña Programación Orientada a Objetos (POO) en Python mediante gamificación. Los estudiantes resuelven actividades evaluadas automáticamente por IA, acumulan XP, suben de nivel y compiten en un ranking. Los docentes crean actividades, monitorean el progreso y califican manualmente.",
+      "technologies": [
+        "Django 5.2",
+        "Python",
+        "MySQL",
+        "Groq API (LLaMA 3.1)",
+        "Tailwind CSS",
+        "HTML"
+      ],
+      "team": [
+        {
+          "name": "Santiago David Lopez",
+          "role": "Desarrollador"
+        },
+        {
+          "name": "Francisco Tello Mirama",
+          "role": "Desarrollador"
+        }
+      ],
+      "githubUrl": "https://github.com/THEBAT02468/POO-Gamificado.git",
+      "images": [
+        "/img/proyectos/codequest/1.jpeg",
+        "/img/proyectos/codequest/2.jpeg",
+        "/img/proyectos/codequest/3.jpeg",
+        "/img/proyectos/codequest/4.jpeg"
+      ],
+      "logros": "Proyecto de grado (AUNAR, octavo semestre). Implementación de sandbox seguro para ejecución de código, calificación automática por IA y sistema de gamificación completo.",
+      "tags": [
+        "Proyecto de Grado",
+        "IA Integrada",
+        "Gamificación"
+      ],
+      "techSheet": {
+        "year": "2026",
+        "role": "Full-Stack",
+        "platform": "Web"
+      },
+      "widgetText": "Proyecto Web",
+      "widgetIcon": "🚀",
+      "logo": "/img/proyectos/codequest.svg"
+    },
+    {
+      "name": "English From Zero",
+      "isActive": true,
+      "description": "Aplicación para aprender inglés desde cero para hispanohablantes. 100% offline, con ruta de aprendizaje A0–C1, repetición espaciada (FSRS), gramática inductiva, diccionario integrado y exportación de progreso por archivo o código QR.",
+      "technologies": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Capacitor",
+        "IndexedDB (Dexie)",
+        "GitHub Actions"
+      ],
+      "team": [
+        {
+          "name": "Francisco Tello",
+          "role": "Desarrollador Principal"
+        }
+      ],
+      "githubUrl": "https://github.com/tmALEJO/english-from-zero.git",
+      "images": [
+        "/img/proyectos/english-from-zero/1.jpeg",
+        "/img/proyectos/english-from-zero/2.jpeg",
+        "/img/proyectos/english-from-zero/3.jpeg",
+        "/img/proyectos/english-from-zero/4.jpeg",
+        "/img/proyectos/english-from-zero/5.jpeg"
+      ],
+      "logros": "Aplicación 100% offline sin APIs de pago. Pruebas automatizadas del motor de repaso y compilación del APK vía GitHub Actions.",
+      "tags": [
+        "100% Offline",
+        "React 19",
+        "App Android"
+      ],
+      "techSheet": {
+        "year": "2026",
+        "role": "Desarrollador",
+        "platform": "Multiplataforma"
+      },
+      "widgetText": "Disponible en Web y Android",
+      "widgetIcon": "devices",
+      "logo": "/img/proyectos/english-from-zero.svg"
+    },
+    {
+      "name": "Gestor de Campañas de Email",
+      "isActive": true,
+      "description": "Aplicación de automatización para la gestión de campañas de correo masivo: limpieza de bases de datos, selección de correos con filtros, verificación de validez con ClearBounce, control de estados y exportación de lotes listos para Brevo.",
+      "technologies": [
+        "Flask",
+        "Python",
+        "SQLite",
+        "Brevo",
+        "ClearBounce"
+      ],
+      "team": [
+        {
+          "name": "Francisco Tello",
+          "role": "Desarrollador"
+        }
+      ],
+      "githubUrl": "https://github.com/tmALEJO/gestor-campanas-email.git",
+      "images": [
+        "/img/proyectos/gestor-campanas/1.jpeg",
+        "/img/proyectos/gestor-campanas/2.jpeg",
+        "/img/proyectos/gestor-campanas/3.jpeg",
+        "/img/proyectos/gestor-campanas/4.jpeg",
+        "/img/proyectos/gestor-campanas/5.jpeg"
+      ],
+      "logros": "Automatización de un flujo que antes era manual, reduciendo el trabajo operativo. Servidor local con respaldos automáticos y sincronización de estado.",
+      "tags": [
+        "Automatización",
+        "Email Marketing",
+        "Gestión de Datos"
+      ],
+      "techSheet": {
+        "year": "2026",
+        "role": "Full-Stack",
+        "platform": "Web local"
+      },
+      "widgetText": "Automatización local",
+      "widgetIcon": "⚙️",
+      "logo": "/img/proyectos/gestor-campanas-email.svg"
+    }
+  ],
   "volunteer": [],
-  "references": []
+  "references": [],
+  "certifications": [
+    {
+      "name": "Certificate of completion: Claude 101",
+      "issuer": "Anthropic",
+      "date": "nov. 2026",
+      "credentialId": "ibvf736ysnf9",
+      "image": "/img/certificados/claude101.png",
+      "description": "Me complace completar el curso Claude 101 de Anthropic Academy. Aprendí a dominar esta IA: desde conectar herramientas y realizar búsquedas empresariales, hasta aplicar técnicas de investigación profunda y casos de uso prácticos por rol. Una excelente base para integrar IA generativa en flujos de trabajo profesionales."
+    },
+    {
+      "name": "Cómo funcionan los equipos en la empresa",
+      "issuer": "Santander Open Academy",
+      "date": "nov. 2026",
+      "credentialId": "d9e5b718db214381bee8d16ac4b4cbae",
+      "image": "/img/certificados/equipos.png",
+      "description": "Aprendí a diferenciar un simple grupo de personas de un verdadero equipo. Vimos cómo optimizar proyectos definiendo bien los cargos y responsabilidades de cada uno para evitar conflictos. También analizamos el funcionamiento de las empresas desde lo formal (tareas y jerarquías) y lo informal (relaciones y confianza). Entender cómo se conectan ambas partes es clave para unir al equipo, mejorar la comunicación y lograr los objetivos."
+    },
+    {
+      "name": "Introducción al Conocimiento de la Ciberseguridad",
+      "issuer": "HP FOUNDATION",
+      "date": "nov. 2026",
+      "credentialId": "d19a8b05-26d9-4afe-83c3-82136ad528ad",
+      "image": "/img/certificados/ciberseguridad.png",
+      "description": "Certificación de finalización del curso de HP LIFE. En este curso aprendí a: Identificar las amenazas frecuentes a la ciberseguridad y descubrir formas básicas de proteger la seguridad de la información y los datos en línea."
+    }
+  ]
 }

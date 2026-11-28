@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">CodeQuest - control de videojuego</title>
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <path d="M36 38h56c12 0 20 8 23 21l7 31c2 10-9 17-17 10L89 87H39L23 100C15 107 4 100 6 90l7-31c3-13 11-21 23-21Z" fill="url(#purple)"/>
+  <path d="M34 55v22M23 66h22" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="91" cy="59" r="5" fill="#fff"/><circle cx="103" cy="72" r="5" fill="#fff"/>
+  <path d="m60 57 8 7-8 7M76 57l-8 7 8 7" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -5,7 +5,7 @@ import Footer from '../components/Footer.astro';
 import WaterDrops from '../components/WaterDrops.astro';
 import cv from '../cv.json';
 
-const { basics, work, education, skills, languages } = cv;
+const { basics, work, education, certifications, skills, languages } = cv;
 
 // Skill groups con íconos y colores
 const skillGroups = [
@@ -18,7 +18,7 @@ const skillGroups = [
     glowHover: "hover:shadow-[0_0_22px_#38bdf8]/60",
     text: "text-cyan-300",
     bg: "bg-cyan-400/10",
-    items: skills.filter(s => ["HTML","CSS","JavaScript","React","TypeScript"].includes(s.name))
+    items: skills.filter(s => ["HTML","CSS","JavaScript","React","React 19","TypeScript"].includes(s.name))
   },
   {
     label: "Backend & Lenguajes",
@@ -29,7 +29,7 @@ const skillGroups = [
     glowHover: "hover:shadow-[0_0_22px_#a855f7]/60",
     text: "text-purple-300",
     bg: "bg-purple-400/10",
-    items: skills.filter(s => ["Python","Java","C++","Django"].includes(s.name))
+    items: skills.filter(s => ["Python","Java","C++","Django","Flask"].includes(s.name))
   },
   {
     label: "ML & IoT",
@@ -40,7 +40,7 @@ const skillGroups = [
     glowHover: "hover:shadow-[0_0_22px_#f472b6]/60",
     text: "text-pink-300",
     bg: "bg-pink-400/10",
-    items: skills.filter(s => ["Machine Learning","IoT / TinyML","Edge Impulse"].includes(s.name))
+    items: skills.filter(s => ["Machine Learning","IoT / TinyML","TinyML","Edge Impulse"].includes(s.name))
   },
   {
     label: "Datos & BD",
@@ -51,7 +51,7 @@ const skillGroups = [
     glowHover: "hover:shadow-[0_0_22px_#3b82f6]/60",
     text: "text-blue-300",
     bg: "bg-blue-400/10",
-    items: skills.filter(s => ["MySQL","Bases de Datos","Análisis de Datos"].includes(s.name))
+    items: skills.filter(s => ["MySQL","SQLite","Bases de Datos","Análisis de Datos"].includes(s.name))
   },
   {
     label: "Herramientas",
@@ -62,7 +62,7 @@ const skillGroups = [
     glowHover: "hover:shadow-[0_0_22px_#4ade80]/60",
     text: "text-green-300",
     bg: "bg-green-400/10",
-    items: skills.filter(s => ["Git & GitHub","Google Colab","Redes","Seguridad Informática"].includes(s.name))
+    items: skills.filter(s => ["Git & GitHub","Google Colab","Redes","Seguridad Informática","Capacitor","WordPress","Elementor Pro","GSAP","Brevo","SPF","DKIM","DMARC"].includes(s.name))
   }
 ];
 
@@ -77,167 +77,61 @@ const levelDots: Record<string, number> = { "Básico": 1, "Intermedio": 2, "Avan
 
     <!-- ══════════ HERO BIO (NUEVO) ══════════ -->
     <section class="max-w-6xl mx-auto px-6 pt-16 pb-10">
-      <div class="relative overflow-hidden">
-        <div class="grid lg:grid-cols-[280px_1fr] gap-12 items-center">
-          
-          <!-- FOTO -->
-          <div class="flex justify-center">
-            <div class="relative">
-              <div class="absolute inset-0 rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 blur-xl opacity-40"></div>
-              <div class="relative w-56 h-56 rounded-full overflow-hidden border-[5px] border-cyan-400 shadow-[0_0_45px_#22d3ee]">
-                <img
-                  src="/img/Fotoibiografia.jpeg"
-                  alt="Alejo Tello"
-                  class="w-full h-full object-cover object-top"
-                />
-              </div>
-              <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-black/80 border border-green-400/40 rounded-full px-4 py-1.5 flex items-center gap-2">
-                <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
-                <span class="text-green-300 text-xs">
-                  Disponible
-                </span>
-              </div>
+      <div class="grid items-center gap-10 lg:grid-cols-[280px_1fr] lg:gap-12">
+        <div class="flex justify-center">
+          <div class="relative">
+            <div class="absolute inset-0 rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 blur-xl opacity-40"></div>
+            <div class="relative h-56 w-56 overflow-hidden rounded-full border-[5px] border-cyan-400 shadow-[0_0_45px_#22d3ee]">
+              <img src="/img/Fotoibiografia.jpeg" alt="Alejo Tello" class="h-full w-full object-cover object-top" />
+            </div>
+            <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-2 rounded-full border border-green-400/40 bg-black/80 px-4 py-1.5">
+              <span class="h-2 w-2 animate-pulse rounded-full bg-green-400"></span><span class="text-xs text-green-300">Disponible</span>
             </div>
           </div>
-
-          <!-- INFO -->
-          <div>
-            <p class="text-cyan-300 text-lg mb-2">
-              Hola, soy 
-            </p>
-            <h1 class="text-5xl md:text-7xl font-black leading-none mb-4">
-              <span class="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
-                Alejo
-              </span>
-              <span class="text-white">
-                Tello
-              </span>
-            </h1>
-            <p class="text-cyan-300 text-xl md:text-2xl font-semibold mb-6">
-              {basics.label}
-            </p>
-            <p
-              class="text-gray-300 text-lg leading-relaxed max-w-3xl mb-8"
-              set:html={basics.summary}
-            />
-
-            <div class="flex flex-wrap gap-3 mb-8">
-              {[
-                "Full Stack Dev",
-                "TinyML / IoT",
-                "Machine Learning",
-                "Python",
-                "Edge Impulse"
-              ].map(tag => (
-                <span class="px-4 py-2 rounded-full border border-cyan-400/30 bg-cyan-400/5 text-cyan-300 hover:border-cyan-400 transition-all">
-                  {tag}
-                </span>
-              ))}
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-4">
-              <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
-                <p class="text-[11px] tracking-[0.25em] text-gray-500 mb-1">
-                  UBICACIÓN
-                </p>
-                <p class="text-white">
-                  📍 {basics.location.city}, {basics.location.region}
-                </p>
-              </div>
-              <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
-                <p class="text-[11px] tracking-[0.25em] text-gray-500 mb-1">
-                  UNIVERSIDAD
-                </p>
-                <p class="text-white">
-                  🎓 Corporación Universitaria Autónoma de Nariño
-                </p>
-              </div>
-              <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
-                <p class="text-[11px] tracking-[0.25em] text-gray-500 mb-1">
-                  EXPERIENCIA
-                </p>
-                <p class="text-white">
-                  💼 ITD SAS — IoT & ML
-                </p>
-              </div>
-              <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
-                <p class="text-[11px] tracking-[0.25em] text-gray-500 mb-1">
-                  EMAIL
-                </p>
-                <p class="text-cyan-300 break-all">
-                  📧 {basics.email}
-                </p>
-              </div>
-            </div>
+        </div>
+        <div>
+          <p class="mb-2 text-lg text-cyan-300">Hola, soy</p>
+          <h1 class="mb-4 text-5xl font-black leading-none md:text-7xl"><span class="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">Alejo</span> <span class="text-white">Tello</span></h1>
+          <p class="mb-6 text-xl font-semibold text-cyan-300 md:text-2xl">{basics.label}</p>
+          <p class="mb-8 max-w-3xl text-lg leading-relaxed text-gray-300" set:html={basics.summary} />
+          <div class="flex flex-wrap gap-3">
+            {["Full Stack Dev","TinyML / IoT","Machine Learning","Python","Edge Impulse"].map(tag => (
+              <span class="rounded-full border border-cyan-400/30 bg-cyan-400/5 px-4 py-2 text-cyan-300 transition hover:border-cyan-400">{tag}</span>
+            ))}
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ══════════ EXPERIENCIA ══════════ -->
     <section class="max-w-5xl mx-auto px-6 mt-10">
-      <div class="flex items-center gap-4 mb-8">
-        <div class="h-px flex-1 bg-gradient-to-r from-transparent via-cyan-400/40 to-cyan-400/60"></div>
-        <h2 class="flex items-center gap-2 text-2xl font-extrabold text-white whitespace-nowrap">
-          <span class="text-3xl">💼</span> Experiencia
-        </h2>
-        <div class="h-px flex-1 bg-gradient-to-l from-transparent via-cyan-400/40 to-cyan-400/60"></div>
-      </div>
-
-      {work.map(({ name, position, startDate, endDate, summary, highlights }) => {
-        const startStr = new Date(startDate).toLocaleDateString("es-CO", { month: "long", year: "numeric" });
-        const endStr = endDate ? new Date(endDate).toLocaleDateString("es-CO", { month: "long", year: "numeric" }) : "Actual";
-        return (
-          <div class="relative bg-white/4 border border-cyan-400/20 rounded-3xl overflow-hidden shadow-[0_0_30px_#0ea5e9]/15 hover:shadow-[0_0_50px_#38bdf8]/30 transition-all duration-500">
-            <div class="h-0.5 w-full bg-gradient-to-r from-cyan-400/0 via-cyan-400 to-cyan-400/0"></div>
-            <div class="p-8">
-              <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 mb-6">
-                <div class="flex items-start gap-4">
-                  <div class="w-12 h-12 rounded-xl bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center text-2xl shrink-0 shadow-[0_0_15px_#0ea5e9]/30">
-                    🏢
-                  </div>
-                  <div>
-                    <h3 class="text-xl font-bold text-white">{name}</h3>
-                    <p class="text-cyan-300 text-sm mt-0.5 font-medium">{position}</p>
-                  </div>
-                </div>
-                <div class="flex flex-col items-end gap-1 shrink-0">
-                  <span class="text-xs text-gray-400 italic bg-white/5 border border-white/10 px-3 py-1.5 rounded-lg">
-                    {startStr} — {endStr}
-                  </span>
-                  <span class="text-xs text-green-400 font-semibold flex items-center gap-1">
-                    <span class="w-1.5 h-1.5 rounded-full bg-green-400"></span> Completado
-                  </span>
-                </div>
-              </div>
-
-              <p class="text-gray-300 text-sm mb-6 leading-relaxed border-l-2 border-cyan-400/40 pl-4">
-                {summary}
-              </p>
-
-              <div class="flex flex-wrap gap-2">
-                {highlights
-                  .filter(h => !h.startsWith("Horario"))
-                  .map(h => (
-                    <span class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/5 border border-white/10 text-gray-300 text-xs hover:border-cyan-400/30 hover:text-cyan-300 transition-all duration-300">
-                      <span class="text-cyan-400">▹</span> {h}
-                    </span>
-                  ))
-                }
-              </div>
-
-              {highlights.find(h => h.startsWith("Horario")) && (
-                <p class="mt-4 text-xs text-gray-500 italic">
-                  🕐 {highlights.find(h => h.startsWith("Horario"))}
-                </p>
-              )}
-            </div>
-          </div>
-        );
-      })}
+      <div class="flex items-center gap-4 mb-8"><div class="h-px flex-1 bg-gradient-to-r from-transparent via-cyan-400/40 to-cyan-400/60"></div><h2 class="text-2xl font-extrabold text-white whitespace-nowrap">Experiencia</h2><div class="h-px flex-1 bg-gradient-to-l from-transparent via-cyan-400/40 to-cyan-400/60"></div></div>
+      <ol class="relative ml-3 border-l border-cyan-400/30 space-y-6">
+        {work.map(({ name, position, dateLabel, location, summary, highlights }) => (
+          <li class="relative pl-8 sm:pl-10"><span class="absolute -left-[7px] top-7 h-3.5 w-3.5 rounded-full border-2 border-cyan-300 bg-slate-950 shadow-[0_0_14px_#22d3ee]" aria-hidden="true"></span>
+            <article class="rounded-2xl border border-white/10 bg-slate-950/60 p-5 sm:p-7 shadow-lg transition hover:border-cyan-400/30">
+              <div class="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between"><div class="min-w-0"><h3 class="text-lg sm:text-xl font-bold leading-snug text-white">{position}</h3><p class="mt-1 text-cyan-300 font-medium break-words">{name}</p></div><div class="sm:text-right shrink-0"><span class="inline-flex rounded-full border border-cyan-300/20 bg-cyan-300/10 px-3 py-1 text-xs font-medium text-cyan-100">{dateLabel}</span><p class="mt-2 text-sm text-gray-400">{location}</p></div></div>
+              <p class="mt-5 max-w-3xl whitespace-pre-line text-sm sm:text-base leading-7 text-gray-300">{summary}</p><ul class="mt-4 list-disc space-y-2 pl-5 marker:text-cyan-300">{highlights.map(item => (<li class="break-words text-sm leading-6 text-gray-300">{item}</li>))}</ul>
+            </article>
+          </li>
+        ))}
+      </ol>
     </section>
 
     <!-- ══════════ EDUCACIÓN ══════════ -->
+    <section class="max-w-5xl mx-auto px-6 mt-12" aria-labelledby="certifications-title">
+      <div class="mb-6"><h2 id="certifications-title" class="text-2xl font-extrabold text-white">Licencias y certificaciones</h2><p class="mt-2 text-sm text-gray-400">Credenciales y formación complementaria.</p></div>
+      <div class="grid gap-4">
+        {certifications.map((cert, index) => (
+          <article class="flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 sm:flex-row sm:items-center sm:p-5">
+            <div class="flex shrink-0 items-center gap-4"><div class="flex h-12 w-12 items-center justify-center rounded-xl border border-cyan-300/20 bg-cyan-300/10 text-sm font-bold text-cyan-200" aria-hidden="true">{cert.issuer === "Anthropic" ? "A" : cert.issuer === "HP FOUNDATION" ? "HP" : "SO"}</div><img src={cert.image} alt={"Miniatura del certificado: " + cert.name} loading="lazy" data-certificate-open={index} class="h-16 w-24 cursor-zoom-in rounded-lg border border-white/15 object-cover transition hover:border-cyan-300/60" /></div>
+            <div class="min-w-0 flex-1"><h3 class="font-bold leading-snug text-white">{cert.name}</h3><p class="mt-1 text-sm text-gray-300">{cert.issuer}</p><p class="mt-1 text-xs text-gray-400">Emitido {cert.date} <span class="mx-1">&middot;</span> ID de la credencial: <span class="break-all">{cert.credentialId}</span></p><p data-certificate-description class="mt-3 line-clamp-2 text-sm leading-6 text-gray-300">{cert.description}</p><button type="button" data-description-toggle aria-expanded="false" class="mt-2 text-sm font-semibold text-cyan-300 underline decoration-cyan-300/50 underline-offset-4 hover:text-cyan-100">Leer m&aacute;s</button></div>
+            <button type="button" data-certificate-open={index} class="inline-flex shrink-0 items-center justify-center rounded-lg border border-cyan-300/30 px-4 py-2 text-sm font-semibold text-cyan-200 transition hover:bg-cyan-300/10 focus:outline-none focus:ring-2 focus:ring-cyan-300">Mostrar credencial</button>
+            <dialog data-certificate-dialog={index} aria-label={"Certificado: " + cert.name} class="m-auto max-h-[90vh] max-w-[95vw] rounded-2xl border border-white/20 bg-slate-950 p-3 text-white shadow-2xl backdrop:bg-black/80 sm:p-5"><div class="flex items-center justify-between gap-4 pb-3"><p class="text-sm font-semibold text-white">{cert.name}</p><button type="button" data-certificate-close={index} aria-label="Cerrar certificado" class="rounded-lg px-3 py-1 text-xl text-gray-300 hover:bg-white/10 hover:text-white">×</button></div><img src={cert.image} alt={"Certificado: " + cert.name} class="max-h-[75vh] max-w-full rounded-lg object-contain" /></dialog>
+          </article>
+        ))}
+      </div>
+    </section>
+
     <section class="max-w-5xl mx-auto px-6 mt-16">
       <div class="flex items-center gap-4 mb-8">
         <div class="h-px flex-1 bg-gradient-to-r from-transparent via-purple-400/40 to-purple-400/60"></div>
@@ -350,6 +244,30 @@ const levelDots: Record<string, number> = { "Básico": 1, "Intermedio": 2, "Avan
   </main>
 
   <Footer />
+<script>
+  document.querySelectorAll<HTMLButtonElement>("[data-description-toggle]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const description = button.previousElementSibling;
+      if (!(description instanceof HTMLElement)) return;
+      const expanded = button.getAttribute("aria-expanded") === "true";
+      button.setAttribute("aria-expanded", String(!expanded));
+      description.classList.toggle("line-clamp-2", expanded);
+      button.textContent = expanded ? "Leer m\u00e1s" : "Leer menos";
+    });
+  });
+  const certificateDialogs = document.querySelectorAll<HTMLDialogElement>("[data-certificate-dialog]");
+  document.querySelectorAll<HTMLElement>("[data-certificate-open]").forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+      const dialog = document.querySelector<HTMLDialogElement>('[data-certificate-dialog="' + trigger.dataset.certificateOpen + '"]');
+      dialog?.showModal();
+    });
+  });
+  document.querySelectorAll<HTMLElement>("[data-certificate-close]").forEach((button) => {
+    button.addEventListener("click", () => { const dialog = button.closest("dialog"); if (dialog instanceof HTMLDialogElement) dialog.close(); });
+  });
+  certificateDialogs.forEach((dialog) => dialog.addEventListener("click", (event) => { if (event.target === dialog) dialog.close(); }));
+</script>
+
 </Layout>
 
 <style>

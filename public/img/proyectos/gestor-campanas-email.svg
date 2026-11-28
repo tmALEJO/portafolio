@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Gestor de Campañas de Email - correo automatizado</title>
+  <defs>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="30" width="88" height="68" rx="13" fill="url(#orange)"/>
+  <path d="m18 42 38 29 38-29" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M83 15h26v26M109 15 77 47" fill="none" stroke="#F97316" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m83 15 26 26" fill="none" stroke="#FDE68A" stroke-width="4" stroke-linecap="round"/>
+</svg>

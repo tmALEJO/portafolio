@@ -1,0 +1,67 @@
+<div class="fixed bottom-4 right-4 z-50">
+  <audio id="portfolio-music" src="/audio/LastChristmas.mp3" preload="auto" autoplay loop></audio>
+  <button
+    id="music-toggle"
+    type="button"
+    aria-label="Reproducir Last Christmas"
+    aria-pressed="false"
+    class="group flex items-center gap-3 rounded-full border border-cyan-300/40 bg-slate-950/90 px-4 py-3 text-cyan-100 shadow-[0_0_24px_#22d3ee]/25 backdrop-blur transition-all duration-300 hover:scale-105 hover:border-fuchsia-200 hover:text-white hover:shadow-[0_0_28px_#e879f9]/35 focus:outline-none focus:ring-2 focus:ring-cyan-300"
+  >
+    <svg data-music-icon aria-hidden="true" viewBox="0 0 24 24" class="h-6 w-6 shrink-0 fill-current">
+      <path d="M9 18V5l12-2v13h-2V5.4l-8 1.34V18a4 4 0 1 1-2-3.46V18a2 2 0 1 0 2 2V8.76l8-1.34V13a4 4 0 1 1-2-3.46V6.1l-8 1.34V18H9Z"></path>
+    </svg>
+    <span class="min-w-0 text-left"><span class="block text-xs font-bold">Last Christmas</span><span data-player-state class="block text-[10px] text-cyan-200/70">Pausada</span></span>
+    <svg data-play-icon aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4 shrink-0 fill-current">
+      <path d="M8 5.5v13l10-6.5-10-6.5Z"></path>
+    </svg>
+    <svg data-pause-icon aria-hidden="true" viewBox="0 0 24 24" class="hidden h-4 w-4 shrink-0 fill-current">
+      <path d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"></path>
+    </svg>
+    <span class="sr-only">Control de reproducción de música</span>
+  </button>
+</div>
+
+<script>
+  const audio = document.querySelector<HTMLAudioElement>("#portfolio-music");
+  const toggle = document.querySelector<HTMLButtonElement>("#music-toggle");
+  const playIcon = toggle?.querySelector<SVGElement>("[data-play-icon]");
+  const pauseIcon = toggle?.querySelector<SVGElement>("[data-pause-icon]");
+  const musicIcon = toggle?.querySelector<SVGElement>("[data-music-icon]");
+  const playerState = toggle?.querySelector<HTMLElement>("[data-player-state]");
+
+  const syncPlayerState = () => {
+    if (!audio || !toggle || !playIcon || !pauseIcon) return;
+    const isPlaying = !audio.paused;
+    playIcon.classList.toggle("hidden", isPlaying);
+    pauseIcon.classList.toggle("hidden", !isPlaying);
+    toggle.setAttribute("aria-pressed", String(isPlaying));
+    toggle.setAttribute("aria-label", isPlaying ? "Pausar Last Christmas" : "Reproducir Last Christmas");
+    playerState && (playerState.textContent = isPlaying ? "Reproduciendo" : "Pausada");
+    musicIcon?.classList.toggle("animate-pulse", isPlaying);
+  };
+
+  toggle?.addEventListener("click", async () => {
+    if (!audio) return;
+    if (audio.paused) {
+      try {
+        await audio.play();
+      } catch {
+        syncPlayerState();
+      }
+    } else {
+      audio.pause();
+    }
+    syncPlayerState();
+  });
+
+  audio?.addEventListener("play", syncPlayerState);
+  audio?.addEventListener("pause", syncPlayerState);
+  audio?.addEventListener("ended", syncPlayerState);
+
+  if (audio) {
+    audio.play().then(syncPlayerState).catch(() => {
+      syncPlayerState();
+      if (playerState) playerState.textContent = "Toca para activar";
+    });
+  }
+</script>
