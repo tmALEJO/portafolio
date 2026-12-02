@@ -1,7 +1,7 @@
 ---
 import "../global.css";
 import MusicPlayer from "../components/MusicPlayer.astro";
-import { Analytics } from '@vercel/analytics/react';
+import Analytics from '@vercel/analytics/astro';
 
 interface Props {
   title?: string;
@@ -22,7 +22,7 @@ const { title = "Alejo Tello | Portafolio" } = Astro.props;
   <body>
     <slot />
     <MusicPlayer />
-    <Analytics client:only="react" />
+    <Analytics />
   </body>
 </html>
 
